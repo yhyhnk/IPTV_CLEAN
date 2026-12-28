@@ -51,6 +51,12 @@ http://ylt.7766.org:333/hls/38/index.m3u8
 http://ylt.7766.org:333/hls/40/index.m3u8
 #EXTINF:-1 tvg-id="hebei" tvg-name="河北卫视" tvg-logo="logos/hebei.png" group-title="地方卫视",河北卫视
 http://218.104.239.114:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="shanxi" tvg-name="山西卫视" tvg-logo="logos/shanxi.png" group-title="地方卫视",山西卫视
+http://a.shushan.win:1905/relay/shanxi-satellite.m3u8
+#EXTINF:-1 tvg-id="shanxi" tvg-name="山西卫视" tvg-logo="logos/shanxi.png" group-title="地方卫视",山西卫视
+http://125.94.244.169:7004/relay/shanxi-satellite.m3u8
+#EXTINF:-1 tvg-id="shanxi" tvg-name="山西卫视" tvg-logo="logos/shanxi.png" group-title="地方卫视",山西卫视
+http://45.114.109.148:1905/relay/shanxi-satellite.m3u8
 #EXTINF:-1 tvg-id="liaoning" tvg-name="辽宁卫视" tvg-logo="logos/liaoning.png" group-title="地方卫视",辽宁卫视
 http://125.43.240.182:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="jilin" tvg-name="吉林卫视" tvg-logo="logos/jilin.png" group-title="地方卫视",吉林卫视
@@ -115,6 +121,12 @@ http://221.7.49.226:50085/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/relay/xizang-satellite.m3u8
 #EXTINF:-1 tvg-id="shaanxi" tvg-name="陕西卫视" tvg-logo="logos/shaanxi.png" group-title="地方卫视",陕西卫视
 http://bobohome.ignorelist.com:20247/migu?id=738910838.m3u8
+#EXTINF:-1 tvg-id="gansu" tvg-name="甘肃卫视" tvg-logo="logos/gansu.png" group-title="地方卫视",甘肃卫视
+http://116.230.255.241:4010/relay/gansu-1.m3u8
+#EXTINF:-1 tvg-id="gansu" tvg-name="甘肃卫视" tvg-logo="logos/gansu.png" group-title="地方卫视",甘肃卫视
+http://1.14.201.195:1905/relay/gansu-1.m3u8
+#EXTINF:-1 tvg-id="gansu" tvg-name="甘肃卫视" tvg-logo="logos/gansu.png" group-title="地方卫视",甘肃卫视
+http://115.29.242.38:9008/relay/gansu-1.m3u8
 #EXTINF:-1 tvg-id="qinghai" tvg-name="青海卫视" tvg-logo="logos/qinghai.png" group-title="地方卫视",青海卫视
 http://cdn6.bkpcp.top/tl/tuiliu.php?id=qhws
 #EXTINF:-1 tvg-id="ningxia" tvg-name="宁夏卫视" tvg-logo="logos/ningxia.png" group-title="地方卫视",宁夏卫视
